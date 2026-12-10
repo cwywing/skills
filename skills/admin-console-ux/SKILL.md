@@ -7,16 +7,19 @@ description: >-
   ops habits — not developer-invented chrome. It enforces shared layout,
   geometrically aligned action columns, high-contrast nav selected state,
   todo-first filters, locale status tags, confirms/modals, design-system glue
-  CSS only, and a mandatory every-page browser walkthrough table. Trigger on
-  phrases like "优化管理后台", "后台样式/交互", "admin UI 统一", "操作列歪了",
-  "导航选中看不清", "按钮对不齐", "修 AI 生成的后台", "按运营习惯过一遍",
-  "按 Ant Design / Element 改后台", or when the user pastes an admin screenshot
-  and asks to make it look like a real ops console. Use it even when the user
-  only says "把后台弄好看点" or "对齐一下后台" without naming Ant Design —
-  operational consistency is the goal. Do not use for consumer H5, marketing
-  landings, or brand-differentiated consumer UI.
+  CSS only, dense ops lists (search collapsed, short stat strip, merged
+  columns, tags kept, time zone on the column), and a mandatory every-page
+  browser walkthrough table. Trigger on phrases like "优化管理后台",
+  "后台样式/交互", "admin UI 统一", "操作列歪了", "导航选中看不清",
+  "按钮对不齐", "首屏太少", "列表太挤", "搜索默认收起", "字段不符合运营",
+  "修 AI 生成的后台", "按运营习惯过一遍", "按 Ant Design / Element 改后台",
+  or when the user pastes an admin screenshot and asks to make it look like a
+  real ops console. Use it even when the user only says "把后台弄好看点" or
+  "对齐一下后台" without naming Ant Design — operational consistency is the
+  goal. Do not use for consumer H5, marketing landings, or brand-differentiated
+  consumer UI.
 metadata:
-  version: "1.3.0"
+  version: "1.4.0"
 ---
 
 # Admin Console UX（中后台交互与样式）
@@ -82,7 +85,9 @@ Admin Console UX:
 
 Read on demand:
 
+- **EvairSIM Admin (this repo)** → [references/evair-admin.md](references/evair-admin.md)
 - Ops habits (walkthrough-derived + B-end table norms) → [references/ops-habits.md](references/ops-habits.md)
+- Dense ops lists (search collapsed, stat strip, merged columns, tags, time zone) → [references/list-density.md](references/list-density.md)
 - Full acceptance checklist → [references/acceptance-checklist.md](references/acceptance-checklist.md)
 - Anti-pattern table + Correct/Incorrect → [references/anti-patterns.md](references/anti-patterns.md)
 
@@ -94,7 +99,8 @@ Read on demand:
 - Tool aesthetic: neutral gray canvas (e.g. `#f0f2f5`), default primary. Marketing cards, purple gradients, heavy shadows, pill stacks fight ops scanning.
 - Master data (venues, categories, warehouses) as its own enabled/disabled module; business forms use selects + server snapshot. Stuffing map-suggest / complex address entry into the document form couples the wrong lifecycle.
 - Prefer select over free text; prefer auto-generated links over paste-the-URL fields.
-- **List page anatomy (ops default):** page header (title + **total count** + primary CTA) → filter/search toolbar (查询 + 重置) → table (human column headers; title/sub cells; Chinese status Tags; actions on the right) → pagination. Keep columns lean — primary line + muted sub-line beats stuffing extra columns.
+- **List page anatomy (ops default):** title and total count share the table tool row → filter/search (查询 + 重置) → table (human column headers; title/sub cells; Chinese status Tags; actions on the right) → pagination. On a dense lookup list, search starts collapsed. Keep columns lean — primary line + muted sub-line beats stuffing extra columns. Full method: [references/list-density.md](references/list-density.md).
+- **Dense ops lists:** when the first screen shows only about four rows, follow list-density before restyling. Target about 7–9 rows. Collapse search (`:search-show="false"`). Flatten stats to one strip. Merge columns ops read together. Keep colored tags. 查看 stays; secondary and dangerous actions go in 更多. The time column header names the real clock (UTC vs browser zone). Do not invent filters or buttons the API does not have. Do not turn a catalog fact such as 「已下架」 into a danger tag on a historical row.
 - **Todo-first defaults:** review/work queues default to the actionable set (e.g. 待处理 = pending+waitlist), not 全部. Changing filters resets to page 1 and preserves other query params across pagination.
 - **Pagination:** when rows can grow, paginate (default ~20/page unless the product already defines a size). Hide pager when only one page. Prefer showing **total row count** near the title or pager — ops care about volume more than "page 3 of N" alone.
 - **Role-aware columns:** if the signed-in role can see multiple scopes (region / tenant / org), add that dimension as a column **and** a filter on cross-scope lists. Single-scope roles omit the redundant column.

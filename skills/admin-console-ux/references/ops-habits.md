@@ -20,6 +20,11 @@ These came from real admin QA (screenshot → fix → browser pass). Keep the ru
 | Some pages lack nav highlight or logout | One shared chrome; selected state obvious; logout on every page |
 | Create form sits above and buries the list | List first; form below or separate route; header CTA to create |
 | Stats / column headers in English | Human locale headers everywhere (including aggregate tables) |
+| First screen shows ~4 rows | Collapse search; one stat strip; merge columns; keep colored tags. See [list-density.md](list-density.md) |
+| Search form open on entry squeezes the grid | Dense lookup lists start with search collapsed; the toolbar icon opens the same filters |
+| Status rewritten as plain text | Keep the Chinese Tag and its color when the wording changes |
+| Time column has no clock | Header says UTC or the browser zone, matching how the value is rendered |
+| Wide action column of danger links | 查看 stays; secondary and destructive actions go in 更多; omit actions the row cannot use |
 
 ## Page walkthrough script
 
@@ -58,3 +63,6 @@ Zhihu mid-console essays (e.g. [zhuanlan.zhihu.com/p/716135232](https://zhuanlan
 | Form above list (easier for the author) | List first, form second |
 | Scope omitted for "simpler markup" | Scope column/filter when role is cross-scope |
 | English th: `pending` / `approved` | 待审核 / 已通过 |
+| Open search + tall stat cards | Search collapsed; one stat strip; table is the first screen |
+| Many sparse columns | One cell: primary line, muted sub-line, icon for which fact it is |
+| Plain text where a Tag was | Same color Tag, new wording |

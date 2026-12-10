@@ -1,0 +1,329 @@
+{
+  "at": "2026-09-18T00:41:55.257Z",
+  "base": "http://127.0.0.1:8848",
+  "mode": "direct-hash-mock",
+  "results": [
+    {
+      "path": "/home/index",
+      "menu": "首页",
+      "status": "OK",
+      "issue": "OK",
+      "head": "Welcome"
+    },
+    {
+      "path": "/sales/dashboard",
+      "menu": "数据看板",
+      "status": "FAIL",
+      "issue": "主区过短(0)",
+      "head": "Dashboard"
+    },
+    {
+      "path": "/sales/coupons",
+      "menu": "优惠券模板",
+      "status": "OK",
+      "issue": "OK",
+      "head": "Coupon Templates"
+    },
+    {
+      "path": "/sales/marketplace-orders",
+      "menu": "电商 eSIM 订单",
+      "status": "OK",
+      "issue": "OK",
+      "head": "Marketplace eSIM orders"
+    },
+    {
+      "path": "/sales/marketplace-skus",
+      "menu": "平台 SKU 映射",
+      "status": "OK",
+      "issue": "OK",
+      "head": "Platform SKU mappings"
+    },
+    {
+      "path": "/sales/analytics",
+      "menu": "业务数据分析",
+      "status": "OK",
+      "issue": "OK",
+      "head": "Business Data Analysis"
+    },
+    {
+      "path": "/sales/heatmap",
+      "menu": "业务分部热点图",
+      "status": "OK",
+      "issue": "OK",
+      "head": "Business Distribution Heatmap"
+    },
+    {
+      "path": "/customers/b2c",
+      "menu": "个人客户 (B2C)",
+      "status": "OK",
+      "issue": "OK",
+      "head": "App User Management"
+    },
+    {
+      "path": "/customers/b2b/tenants",
+      "menu": "客户列表",
+      "status": "OK",
+      "issue": "OK",
+      "head": "Enterprise Customer Management"
+    },
+    {
+      "path": "/customers/b2b/wallet",
+      "menu": "钱包管理",
+      "status": "OK",
+      "issue": "OK",
+      "head": "Consumption Records"
+    },
+    {
+      "path": "/customers/b2b/base-quote",
+      "menu": "基础报价",
+      "status": "OK",
+      "issue": "OK",
+      "head": "Balance Alert Notification"
+    },
+    {
+      "path": "/customers/b2b/traffic-usage",
+      "menu": "流量使用",
+      "status": "OK",
+      "issue": "OK",
+      "head": "ICCID Traffic Detail"
+    },
+    {
+      "path": "/customers/b2b/sales-revenue",
+      "menu": "销售额报表",
+      "status": "OK",
+      "issue": "OK",
+      "head": "Sales Revenue Management"
+    },
+    {
+      "path": "/products/sku",
+      "menu": "产品管理",
+      "status": "OK",
+      "issue": "OK",
+      "head": "Product Management"
+    },
+    {
+      "path": "/products/suppliers",
+      "menu": "供应商管理",
+      "status": "OK",
+      "issue": "OK",
+      "head": "Supplier Management"
+    },
+    {
+      "path": "/products/pccw/packages",
+      "menu": "套餐管理",
+      "status": "OK",
+      "issue": "OK",
+      "head": "Supplier Management"
+    },
+    {
+      "path": "/products/pccw/recharge-packages",
+      "menu": "充值套餐",
+      "status": "OK",
+      "issue": "OK",
+      "head": "Recharge Package Management"
+    },
+    {
+      "path": "/products/pccw/traffic-policy",
+      "menu": "流量策略",
+      "status": "OK",
+      "issue": "OK",
+      "head": "Traffic Policy Management"
+    },
+    {
+      "path": "/products/red-tea/overview",
+      "menu": "供应商总览",
+      "status": "OK",
+      "issue": "OK",
+      "head": ""
+    },
+    {
+      "path": "/products/red-tea/packages",
+      "menu": "套餐管理",
+      "status": "OK",
+      "issue": "OK",
+      "head": ""
+    },
+    {
+      "path": "/products/red-tea/recharge-packages",
+      "menu": "充值套餐",
+      "status": "FAIL",
+      "issue": "主区过短(0)",
+      "head": ""
+    },
+    {
+      "path": "/resources/sim/list",
+      "menu": "SIM 卡列表",
+      "status": "FAIL",
+      "issue": "主区过短(0)",
+      "head": ""
+    },
+    {
+      "path": "/resources/sim/inspect",
+      "menu": "SIM 快速诊断",
+      "status": "FAIL",
+      "issue": "主区过短(0)",
+      "head": ""
+    },
+    {
+      "path": "/resources/sim/statistics",
+      "menu": "SIM 卡统计",
+      "status": "FAIL",
+      "issue": "主区过短(0)",
+      "head": ""
+    },
+    {
+      "path": "/resources/sim/channel-sku",
+      "menu": "发货管理",
+      "status": "FAIL",
+      "issue": "主区过短(0)",
+      "head": ""
+    },
+    {
+      "path": "/resources/sim/traffic-pools",
+      "menu": "流量池管理",
+      "status": "FAIL",
+      "issue": "主区过短(0)",
+      "head": ""
+    },
+    {
+      "path": "/resources/sim/cdrs",
+      "menu": "CDRs",
+      "status": "FAIL",
+      "issue": "主区过短(0)",
+      "head": ""
+    },
+    {
+      "path": "/resources/esim/qr-analytics",
+      "menu": "QR 扫码分析",
+      "status": "FAIL",
+      "issue": "主区过短(0)",
+      "head": ""
+    },
+    {
+      "path": "/resources/esim/channels",
+      "menu": "渠道分析",
+      "status": "FAIL",
+      "issue": "主区过短(0)",
+      "head": ""
+    },
+    {
+      "path": "/finance/carrier-usage",
+      "menu": "PCCW流量使用分析",
+      "status": "FAIL",
+      "issue": "主区过短(0)",
+      "head": ""
+    },
+    {
+      "path": "/finance/sku-fixed-cost",
+      "menu": "SKU 固定成本",
+      "status": "FAIL",
+      "issue": "主区过短(0)",
+      "head": ""
+    },
+    {
+      "path": "/finance/traffic-cost/pccw",
+      "menu": "PCCW 流量成本",
+      "status": "FAIL",
+      "issue": "主区过短(0)",
+      "head": ""
+    },
+    {
+      "path": "/finance/traffic-cost/red-tea",
+      "menu": "RED TEA 流量成本",
+      "status": "FAIL",
+      "issue": "主区过短(0)",
+      "head": ""
+    },
+    {
+      "path": "/finance/recharge-records",
+      "menu": "充值管理",
+      "status": "FAIL",
+      "issue": "主区过短(0)",
+      "head": ""
+    },
+    {
+      "path": "/finance/profit-report",
+      "menu": "利润报表",
+      "status": "FAIL",
+      "issue": "主区过短(0)",
+      "head": ""
+    },
+    {
+      "path": "/support/notifications",
+      "menu": "通知管理",
+      "status": "FAIL",
+      "issue": "主区过短(0)",
+      "head": ""
+    },
+    {
+      "path": "/support/chat",
+      "menu": "客服聊天",
+      "status": "FAIL",
+      "issue": "主区过短(0)",
+      "head": ""
+    },
+    {
+      "path": "/support/customer-profiles",
+      "menu": "客户资料",
+      "status": "OK",
+      "issue": "OK",
+      "head": "客户资料"
+    },
+    {
+      "path": "/system/tenant",
+      "menu": "租户管理",
+      "status": "OK",
+      "issue": "OK",
+      "head": "Tenant Management"
+    },
+    {
+      "path": "/system/platform",
+      "menu": "系统配置",
+      "status": "OK",
+      "issue": "OK",
+      "head": ""
+    },
+    {
+      "path": "/system/user",
+      "menu": "管理员管理",
+      "status": "OK",
+      "issue": "OK",
+      "head": ""
+    },
+    {
+      "path": "/system/role",
+      "menu": "角色管理",
+      "status": "OK",
+      "issue": "OK",
+      "head": ""
+    },
+    {
+      "path": "/system/menu",
+      "menu": "菜单管理",
+      "status": "OK",
+      "issue": "OK",
+      "head": ""
+    },
+    {
+      "path": "/system/logs",
+      "menu": "系统日志",
+      "status": "OK",
+      "issue": "OK",
+      "head": ""
+    },
+    {
+      "path": "/system/errorLogs",
+      "menu": "前端错误日志",
+      "status": "OK",
+      "issue": "OK",
+      "head": ""
+    },
+    {
+      "path": "/system/notificationCenter",
+      "menu": "统一通知中心",
+      "status": "OK",
+      "issue": "OK",
+      "head": "Unified notification center"
+    }
+  ]
+}

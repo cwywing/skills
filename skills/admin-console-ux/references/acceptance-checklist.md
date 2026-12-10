@@ -10,6 +10,7 @@ Read when executing step 3 of the workflow or when verifying a page before marki
 - [ ] ID / userid / code in monospace; human name first, technical id on sub-line
 - [ ] Cell hierarchy: primary line dark, secondary muted smaller text
 - [ ] Empty values show `—` (not blank / `null` / `undefined`)
+- [ ] Dense lookup list: about 7–9 rows on a desktop first screen; search collapsed; stats are one strip; merged cells keep colored Tags; time column names UTC or the browser zone. See [list-density.md](list-density.md)
 
 ## B. List infrastructure
 

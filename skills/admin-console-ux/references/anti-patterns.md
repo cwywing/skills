@@ -17,6 +17,11 @@ Read when diagnosing a screenshot, reviewing a diff, or teaching why a fix is st
 | Master data in doc form | Map suggest stuffed into session form | Own module + select |
 | CSS cache | "改了看不见" | `filemtime` / version query |
 | Wrong aesthetic | Purple gradients / pill stacks | Neutral ops chrome |
+| First screen ~4 rows | Stat cards + open search + 3-line cells | [list-density.md](list-density.md): collapsed search, one strip, merged columns |
+| Tags dropped when copy changes | Plain text 已领取 / 使用中 | Same Tag colors; new wording inside the Tag |
+| Catalog flag as row failure | Danger tag 「已下架」 on a fulfilled order | Detail drawer; the order row shows order state |
+| Fake toolbar control | 同步最新订单, keyword box, date range the API lacks | Only filters and actions that already exist |
+| Unlabeled clock | 创建 / 安装 with no zone | Header `时间（UTC）` or `时间（{browser zone}）` matching the renderer |
 
 ## Correct vs Incorrect — more cases
 
@@ -55,6 +60,12 @@ Read when diagnosing a screenshot, reviewing a diff, or teaching why a fix is st
 - Incorrect: large create form at the top; table of existing rows below the fold.
 - Correct: table first; 「新建」CTA scrolls to form or opens edit route.
 - Rationale: daily work is mostly review/edit of existing rows, not blank-form entry.
+
+### Dense lookup list
+
+- Incorrect: two rows of stat cards, search open, one fact per column, three danger links, plain text after a wording change.
+- Correct: search collapsed, one stat strip, merged cells, colored tags, 查看 + 更多, time zone in the column header. Method: [list-density.md](list-density.md).
+- Rationale: operators scan rows. Chrome that does not filter or act should not take the first screen. Color is how they triage; removing the tag to “simplify” slows them down.
 
 ### Hard-coded reject
 
